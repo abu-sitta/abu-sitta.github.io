@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abositta.pp.ua/sitemap.xml
+Sitemap: https://abu-sitta.github.io/sitemap.xml
